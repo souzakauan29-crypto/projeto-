@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrinho Smart Farm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Agrinho Smart Farm</h1>
+  <p>Monitoramento Inteligente da Horta Escolar</p>
+</header>
+
+<main>
+  <section class="dashboard">
+
+    <div class="card">
+      <h2>Plantas</h2>
+      <span id="plantas">0</span>
+    </div>
+
+    <div class="card">
+      <h2>Colheitas</h2>
+      <span id="colheitas">12</span>
+    </div>
+
+    <div class="card">
+      <h2>Economia de Água</h2>
+      <span id="agua">35%</span>
+    </div>
+
+  </section>
+
+  <section class="cadastro">
+    <h2>Cadastrar Planta</h2>
+
+    <div class="form-group">
+      <input
+        type="text"
+        id="nomePlanta"
+        placeholder="Digite o nome da planta"
+        maxlength="50"
+      >
+
+      <button id="btnAdicionar">
+        Adicionar
+      </button>
+    </div>
+
+    <ul id="listaPlantas"></ul>
+  </section>
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
